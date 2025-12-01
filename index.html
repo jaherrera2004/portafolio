@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juan Andrés Herrera | Backend Developer</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💼</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="nav-logo">JH<span>.</span></a>
+            <ul class="nav-menu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+                <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-container container">
+            <div class="hero-content">
+                <span class="hero-subtitle">¡Hola! Soy</span>
+                <h1 class="hero-title">Juan Andrés Herrera</h1>
+                <div class="hero-role">
+                    <span class="role-badge">Backend Developer</span>
+                    <span class="hero-location"><i class="fas fa-map-marker-alt"></i> Colombia</span>
+                </div>
+                <p class="hero-description">
+                    Construyendo soluciones escalables y seguras con Java y Python. 
+                    Apasionado por crear APIs robustas y arquitecturas limpias.
+                </p>
+                <div class="hero-social" id="hero-social">
+                    <!-- Se carga dinámicamente desde contacto.json -->
+                </div>
+                <a href="#proyectos" class="hero-cta">
+                    Ver Proyectos <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <div class="hero-decoration"></div>
+                    <div class="hero-avatar">
+                        <i class="fas fa-code"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#habilidades" class="scroll-indicator">
+                <span>Scroll</span>
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Habilidades Section -->
+    <section class="skills" id="habilidades">
+        <div class="container">
+            <h2 class="section-title">Habilidades</h2>
+            <p class="section-subtitle">Tecnologías y herramientas con las que trabajo</p>
+            
+            <div class="skills-grid">
+                <!-- Lenguajes de Programación -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <i class="fas fa-code"></i> Lenguajes de Programación
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-color="java">
+                            <i class="fab fa-java"></i> Java
+                        </span>
+                        <span class="skill-tag" data-color="python">
+                            <i class="fab fa-python"></i> Python
+                        </span>
+                        <span class="skill-tag" data-color="dart">
+                            <i class="fas fa-feather-alt"></i> Dart
+                        </span>
+                        <span class="skill-tag" data-color="javascript">
+                            <i class="fab fa-js-square"></i> JavaScript
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Frameworks & Librerías -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <i class="fas fa-layer-group"></i> Frameworks & Librerías
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-color="spring">
+                            <i class="fas fa-leaf"></i> Spring Boot
+                        </span>
+                        <span class="skill-tag" data-color="flask">
+                            <i class="fas fa-flask"></i> Flask
+                        </span>
+                        <span class="skill-tag" data-color="fastapi">
+                            <i class="fas fa-bolt"></i> FastAPI
+                        </span>
+                        <span class="skill-tag" data-color="flutter">
+                            <i class="fas fa-mobile-alt"></i> Flutter
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Bases de Datos -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <i class="fas fa-database"></i> Bases de Datos
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-color="mysql">
+                            <i class="fas fa-database"></i> MySQL
+                        </span>
+                        <span class="skill-tag" data-color="postgresql">
+                            <i class="fas fa-database"></i> PostgreSQL
+                        </span>
+                        <span class="skill-tag" data-color="mongodb">
+                            <i class="fas fa-leaf"></i> MongoDB
+                        </span>
+                        <span class="skill-tag" data-color="firebase">
+                            <i class="fas fa-fire"></i> Firebase
+                        </span>
+                    </div>
+                </div>
+
+                <!-- DevOps & Cloud -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <i class="fas fa-cloud"></i> DevOps & Cloud
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-color="docker">
+                            <i class="fab fa-docker"></i> Docker
+                        </span>
+                        <span class="skill-tag" data-color="cloudflare">
+                            <i class="fas fa-cloud"></i> Cloudflare
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Herramientas -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <i class="fas fa-tools"></i> Herramientas
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-color="git">
+                            <i class="fab fa-git-alt"></i> Git
+                        </span>
+                        <span class="skill-tag" data-color="vscode">
+                            <i class="fas fa-code"></i> VS Code
+                        </span>
+                        <span class="skill-tag" data-color="intellij">
+                            <i class="fas fa-brain"></i> IntelliJ IDEA
+                        </span>
+                        <span class="skill-tag" data-color="postman">
+                            <i class="fas fa-paper-plane"></i> Postman
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos Section -->
+    <section class="projects" id="proyectos">
+        <div class="container">
+            <h2 class="section-title">Proyectos</h2>
+            <p class="section-subtitle">Algunos de mis trabajos recientes</p>
+            
+            <div class="projects-grid" id="projects-container">
+                <!-- Los proyectos se cargarán dinámicamente con JavaScript -->
+                <div class="projects-loading">
+                    <i class="fas fa-spinner fa-spin"></i>
+                    <p>Cargando proyectos...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <p class="section-subtitle">¿Tienes un proyecto en mente? ¡Hablemos!</p>
+            
+            <div class="contact-cards" id="contact-cards">
+                <!-- Se carga dinámicamente desde contacto.json -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#" class="footer-logo">JH<span>.</span></a>
+                <p class="footer-copyright">
+                    &copy; 2025 Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

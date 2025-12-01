@@ -1,0 +1,44 @@
+[
+  {
+    "nombre": "API JJs Car Rent",
+    "descripcion": "API REST para renta de autos con Java 21, Spring Boot, JWT y documentación OpenAPI.",
+    "github": "https://github.com/jaherrera2004/API_JJs_Car_Rent",
+    "youtube": "",
+    "imagen_url": ""
+  },
+  {
+    "nombre": "API Salud Animalia",
+    "descripcion": "Sistema de gestión de citas veterinarias con Spring Boot, JWT y control de acceso por permisos.",
+    "github": "https://github.com/jaherrera2004/API_SALUD_ANIMILIA",
+    "youtube": "",
+    "imagen_url": ""
+  },
+  {
+    "nombre": "MiMercado Frontend Móvil",
+    "descripcion": "App móvil de delivery con Flutter y Firebase, implementando Clean Architecture.",
+    "github": "https://github.com/jaherrera2004/MiMercado-Frontend-Movil",
+    "youtube": "",
+    "imagen_url": ""
+  },
+  {
+    "nombre": "TuCopilotoLegal",
+    "descripcion": "Chatbot RAG de asistencia legal de tránsito usando Google Gemini y ChromaDB.",
+    "github": "https://github.com/jaherrera2004/TuCopilotoLegal",
+    "youtube": "",
+    "imagen_url": ""
+  },
+  {
+    "nombre": "FoodMatch",
+    "descripcion": "Sistema de recomendación de recetas basado en grafos con Python y Flask.",
+    "github": "https://github.com/jaherrera2004/foodmatch",
+    "youtube": "",
+    "imagen_url": ""
+  },
+  {
+    "nombre": "Broken Access Control",
+    "descripcion": "Demo educativa de vulnerabilidades de control de acceso en Flask con JWT.",
+    "github": "https://github.com/jaherrera2004/Broken-Access-Control-Simulation",
+    "youtube": "",
+    "imagen_url": ""
+  }
+]
