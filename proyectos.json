@@ -8,13 +8,13 @@
   },
   {
     "nombre": "API Salud Animalia",
-    "descripcion": "Sistema de gestión de citas veterinarias con Spring Boot, JWT y control de acceso por permisos.",
+    "descripcion": "Sistema de gestión de citas veterinarias con Java, Spring Boot, JWT y control de acceso por permisos.",
     "github": "https://github.com/jaherrera2004/API_SALUD_ANIMILIA",
     "youtube": "",
     "imagen_url": ""
   },
   {
-    "nombre": "MiMercado Frontend Móvil",
+    "nombre": "MiMercado",
     "descripcion": "App móvil de delivery con Flutter y Firebase, implementando Clean Architecture.",
     "github": "https://github.com/jaherrera2004/MiMercado-Frontend-Movil",
     "youtube": "",
@@ -22,7 +22,7 @@
   },
   {
     "nombre": "TuCopilotoLegal",
-    "descripcion": "Chatbot RAG de asistencia legal de tránsito usando Google Gemini y ChromaDB.",
+    "descripcion": "Chatbot RAG de asistencia legal de tránsito usando Python, Google Gemini y ChromaDB.",
     "github": "https://github.com/jaherrera2004/TuCopilotoLegal",
     "youtube": "",
     "imagen_url": ""
@@ -36,7 +36,7 @@
   },
   {
     "nombre": "Broken Access Control",
-    "descripcion": "Demo educativa de vulnerabilidades de control de acceso en Flask con JWT.",
+    "descripcion": "Demo educativa de vulnerabilidades de control de acceso en Python, Flask con JWT.",
     "github": "https://github.com/jaherrera2004/Broken-Access-Control-Simulation",
     "youtube": "",
     "imagen_url": ""

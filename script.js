@@ -374,4 +374,11 @@ async function loadContactInfo() {
 document.addEventListener('DOMContentLoaded', () => {
     loadProjects();
     loadContactInfo();
+    
+    // Update copyright year automatically
+    const copyrightElement = document.getElementById('copyright-year');
+    if (copyrightElement) {
+        const currentYear = new Date().getFullYear();
+        copyrightElement.innerHTML = `&copy; ${currentYear} Todos los derechos reservados.`;
+    }
 }); 
