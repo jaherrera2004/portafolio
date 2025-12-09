@@ -170,6 +170,97 @@ img {
     cursor: pointer;
 }
 
+/* ===== Language Selector ===== */
+.lang-selector {
+    position: relative;
+    margin-left: 20px;
+}
+
+.lang-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    background: var(--bg-tertiary);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-md);
+    color: var(--text-primary);
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.lang-btn:hover {
+    background: var(--bg-card);
+    border-color: var(--accent-primary);
+}
+
+.lang-btn i:first-child {
+    color: var(--accent-primary);
+}
+
+.lang-arrow {
+    font-size: 0.7rem;
+    transition: var(--transition-fast);
+}
+
+.lang-selector.active .lang-arrow {
+    transform: rotate(180deg);
+}
+
+.lang-dropdown {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    min-width: 150px;
+    background: var(--bg-secondary);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-md);
+    padding: 8px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: var(--transition-fast);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    z-index: 1001;
+}
+
+.lang-selector.active .lang-dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.lang-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 10px 12px;
+    background: none;
+    border: none;
+    border-radius: var(--radius-sm);
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.lang-option:hover {
+    background: var(--bg-tertiary);
+    color: var(--text-primary);
+}
+
+.lang-option.active {
+    background: var(--accent-primary);
+    color: var(--text-primary);
+}
+
+.lang-flag {
+    font-size: 1.2rem;
+}
+
 /* ===== Hero Section ===== */
 .hero {
     min-height: 100vh;
@@ -1024,6 +1115,19 @@ img {
     
     .nav-toggle {
         display: block;
+    }
+    
+    .lang-selector {
+        margin-left: 10px;
+    }
+    
+    .lang-btn {
+        padding: 6px 10px;
+        font-size: 0.85rem;
+    }
+    
+    .lang-btn span {
+        display: none;
     }
     
     .hero-title {

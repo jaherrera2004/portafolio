@@ -38,6 +38,7 @@ window.addEventListener('scroll', () => {
 // ===== Load Projects from JSON =====
 async function loadProjects() {
     const container = document.getElementById('projects-container');
+    const lang = window.currentLang || 'es';
     
     try {
         const response = await fetch('./proyectos.json');
@@ -59,10 +60,13 @@ async function loadProjects() {
         
     } catch (error) {
         console.error('Error:', error);
+        const errorMsg = window.translations 
+            ? window.translations[lang].projects.error 
+            : 'Error al cargar los proyectos. Por favor, recarga la página.';
         container.innerHTML = `
             <div class="projects-loading">
                 <i class="fas fa-exclamation-triangle"></i>
-                <p>Error al cargar los proyectos. Por favor, recarga la página.</p>
+                <p>${errorMsg}</p>
             </div>
         `;
     }
@@ -318,6 +322,19 @@ async function loadContactInfo() {
         
         const contactData = await response.json();
         
+        // Get current language translations
+        const lang = window.currentLang || 'es';
+        const t = window.translations ? window.translations[lang].contact : {
+            email: 'Email',
+            sendEmail: lang === 'es' ? 'Enviar correo' : 'Send email',
+            linkedin: 'LinkedIn',
+            connect: lang === 'es' ? 'Conectémonos' : "Let's connect",
+            viewProfile: lang === 'es' ? 'Ver perfil' : 'View profile',
+            github: 'GitHub',
+            checkCode: lang === 'es' ? 'Revisa mi código' : 'Check my code',
+            viewRepos: lang === 'es' ? 'Ver repos' : 'View repos'
+        };
+        
         // Update hero social links
         const heroSocial = document.getElementById('hero-social');
         if (heroSocial) {
@@ -342,25 +359,25 @@ async function loadContactInfo() {
                     <div class="contact-card-icon">
                         <i class="fas fa-envelope"></i>
                     </div>
-                    <h3 class="contact-card-title">Email</h3>
+                    <h3 class="contact-card-title">${t.email}</h3>
                     <p class="contact-card-text">${contactData.email}</p>
-                    <span class="contact-card-action">Enviar correo <i class="fas fa-arrow-right"></i></span>
+                    <span class="contact-card-action">${t.sendEmail} <i class="fas fa-arrow-right"></i></span>
                 </a>
                 <a href="https://${contactData.linkedin}" target="_blank" class="contact-card">
                     <div class="contact-card-icon linkedin">
                         <i class="fab fa-linkedin-in"></i>
                     </div>
-                    <h3 class="contact-card-title">LinkedIn</h3>
-                    <p class="contact-card-text">Conectémonos</p>
-                    <span class="contact-card-action">Ver perfil <i class="fas fa-arrow-right"></i></span>
+                    <h3 class="contact-card-title">${t.linkedin}</h3>
+                    <p class="contact-card-text">${t.connect}</p>
+                    <span class="contact-card-action">${t.viewProfile} <i class="fas fa-arrow-right"></i></span>
                 </a>
                 <a href="${contactData.github}" target="_blank" class="contact-card">
                     <div class="contact-card-icon github">
                         <i class="fab fa-github"></i>
                     </div>
-                    <h3 class="contact-card-title">GitHub</h3>
-                    <p class="contact-card-text">Revisa mi código</p>
-                    <span class="contact-card-action">Ver repos <i class="fas fa-arrow-right"></i></span>
+                    <h3 class="contact-card-title">${t.github}</h3>
+                    <p class="contact-card-text">${t.checkCode}</p>
+                    <span class="contact-card-action">${t.viewRepos} <i class="fas fa-arrow-right"></i></span>
                 </a>
             `;
         }
@@ -372,6 +389,11 @@ async function loadContactInfo() {
 
 // ===== Initialize =====
 document.addEventListener('DOMContentLoaded', () => {
+    // Initialize language selector first
+    if (typeof initLanguageSelector === 'function') {
+        initLanguageSelector();
+    }
+    
     loadProjects();
     loadContactInfo();
     
@@ -379,6 +401,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const copyrightElement = document.getElementById('copyright-year');
     if (copyrightElement) {
         const currentYear = new Date().getFullYear();
-        copyrightElement.innerHTML = `&copy; ${currentYear} Todos los derechos reservados.`;
+        const lang = window.currentLang || 'es';
+        const copyrightText = lang === 'es' 
+            ? `© ${currentYear} Todos los derechos reservados.`
+            : `© ${currentYear} All rights reserved.`;
+        copyrightElement.innerHTML = copyrightText;
     }
 }); 

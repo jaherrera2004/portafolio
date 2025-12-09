@@ -17,11 +17,26 @@
         <nav class="nav container">
             <a href="#" class="nav-logo">JH<span>.</span></a>
             <ul class="nav-menu">
-                <li><a href="#inicio" class="nav-link">Inicio</a></li>
-                <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
-                <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
-                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                <li><a href="#inicio" class="nav-link" data-i18n="nav.home">Inicio</a></li>
+                <li><a href="#habilidades" class="nav-link" data-i18n="nav.skills">Habilidades</a></li>
+                <li><a href="#proyectos" class="nav-link" data-i18n="nav.projects">Proyectos</a></li>
+                <li><a href="#contacto" class="nav-link" data-i18n="nav.contact">Contacto</a></li>
             </ul>
+            <div class="lang-selector">
+                <button class="lang-btn" id="lang-toggle">
+                    <i class="fas fa-globe"></i>
+                    <span id="current-lang">ES</span>
+                    <i class="fas fa-chevron-down lang-arrow"></i>
+                </button>
+                <div class="lang-dropdown" id="lang-dropdown">
+                    <button class="lang-option active" data-lang="es">
+                        <span class="lang-flag">🇪🇸</span> Español
+                    </button>
+                    <button class="lang-option" data-lang="en">
+                        <span class="lang-flag">🇺🇸</span> English
+                    </button>
+                </div>
+            </div>
             <button class="nav-toggle" id="nav-toggle">
                 <i class="fas fa-bars"></i>
             </button>
@@ -32,19 +47,19 @@
     <section class="hero" id="inicio">
         <div class="hero-container container">
             <div class="hero-content">
-                <span class="hero-subtitle">¡Hola! Soy</span>
+                <span class="hero-subtitle" data-i18n="hero.greeting">¡Hola! Soy</span>
                 <h1 class="hero-title">Juan Andrés Herrera</h1>
                 <div class="hero-role">
                     <span class="role-badge">Backend Developer</span>
                     <span class="hero-location"><i class="fas fa-map-marker-alt"></i> Colombia</span>
                 </div>
-                <p class="hero-description">
+                <p class="hero-description" data-i18n="hero.description">
                     Construyendo soluciones confiables mediante arquitectura limpia, patrones sólidos y tecnologías modernas.
                 </p>
                 <div class="hero-social" id="hero-social">
                     <!-- Se carga dinámicamente desde contacto.json -->
                 </div>
-                <a href="#proyectos" class="hero-cta">
+                <a href="#proyectos" class="hero-cta" data-i18n="hero.cta">
                     Ver Proyectos <i class="fas fa-arrow-right"></i>
                 </a>
             </div>
@@ -59,7 +74,7 @@
         </div>
         <div class="hero-scroll">
             <a href="#habilidades" class="scroll-indicator">
-                <span>Scroll</span>
+                <span data-i18n="hero.scroll">Scroll</span>
                 <i class="fas fa-chevron-down"></i>
             </a>
         </div>
@@ -68,14 +83,14 @@
     <!-- Habilidades Section -->
     <section class="skills" id="habilidades">
         <div class="container">
-            <h2 class="section-title">Habilidades</h2>
-            <p class="section-subtitle">Tecnologías y herramientas con las que trabajo</p>
+            <h2 class="section-title" data-i18n="skills.title">Habilidades</h2>
+            <p class="section-subtitle" data-i18n="skills.subtitle">Tecnologías y herramientas con las que trabajo</p>
             
             <div class="skills-grid">
                 <!-- Lenguajes de Programación -->
                 <div class="skill-category">
                     <h3 class="skill-category-title">
-                        <i class="fas fa-code"></i> Lenguajes de Programación
+                        <i class="fas fa-code"></i> <span data-i18n="skills.languages">Lenguajes de Programación</span>
                     </h3>
                     <div class="skill-tags">
                         <span class="skill-tag" data-color="java">
@@ -96,7 +111,7 @@
                 <!-- Frameworks & Librerías -->
                 <div class="skill-category">
                     <h3 class="skill-category-title">
-                        <i class="fas fa-layer-group"></i> Frameworks & Librerías
+                        <i class="fas fa-layer-group"></i> <span data-i18n="skills.frameworks">Frameworks & Librerías</span>
                     </h3>
                     <div class="skill-tags">
                         <span class="skill-tag" data-color="spring">
@@ -117,7 +132,7 @@
                 <!-- Bases de Datos -->
                 <div class="skill-category">
                     <h3 class="skill-category-title">
-                        <i class="fas fa-database"></i> Bases de Datos
+                        <i class="fas fa-database"></i> <span data-i18n="skills.databases">Bases de Datos</span>
                     </h3>
                     <div class="skill-tags">
                         <span class="skill-tag" data-color="mysql">
@@ -138,7 +153,7 @@
                 <!-- DevOps & Cloud -->
                 <div class="skill-category">
                     <h3 class="skill-category-title">
-                        <i class="fas fa-cloud"></i> DevOps & Cloud
+                        <i class="fas fa-cloud"></i> <span data-i18n="skills.devops">DevOps & Cloud</span>
                     </h3>
                     <div class="skill-tags">
                         <span class="skill-tag" data-color="docker">
@@ -153,7 +168,7 @@
                 <!-- Herramientas -->
                 <div class="skill-category">
                     <h3 class="skill-category-title">
-                        <i class="fas fa-tools"></i> Herramientas
+                        <i class="fas fa-tools"></i> <span data-i18n="skills.tools">Herramientas</span>
                     </h3>
                     <div class="skill-tags">
                         <span class="skill-tag" data-color="git">
@@ -177,14 +192,14 @@
     <!-- Proyectos Section -->
     <section class="projects" id="proyectos">
         <div class="container">
-            <h2 class="section-title">Proyectos</h2>
-            <p class="section-subtitle">Algunos de mis trabajos recientes</p>
+            <h2 class="section-title" data-i18n="projects.title">Proyectos</h2>
+            <p class="section-subtitle" data-i18n="projects.subtitle">Algunos de mis trabajos recientes</p>
             
             <div class="projects-grid" id="projects-container">
                 <!-- Los proyectos se cargarán dinámicamente con JavaScript -->
                 <div class="projects-loading">
                     <i class="fas fa-spinner fa-spin"></i>
-                    <p>Cargando proyectos...</p>
+                    <p data-i18n="projects.loading">Cargando proyectos...</p>
                 </div>
             </div>
         </div>
@@ -193,8 +208,8 @@
     <!-- Contacto Section -->
     <section class="contact" id="contacto">
         <div class="container">
-            <h2 class="section-title">Contacto</h2>
-            <p class="section-subtitle">¿Tienes un proyecto en mente? ¡Hablemos!</p>
+            <h2 class="section-title" data-i18n="contact.title">Contacto</h2>
+            <p class="section-subtitle" data-i18n="contact.subtitle">¿Tienes un proyecto en mente? ¡Hablemos!</p>
             
             <div class="contact-cards" id="contact-cards">
                 <!-- Se carga dinámicamente desde contacto.json -->
@@ -207,13 +222,14 @@
         <div class="container">
             <div class="footer-content">
                 <a href="#" class="footer-logo">JH<span>.</span></a>
-                <p class="footer-copyright" id="copyright-year">
+                <p class="footer-copyright" id="copyright-year" data-i18n="footer.copyright">
                     &copy; 2025 Todos los derechos reservados.
                 </p>
             </div>
         </div>
     </footer>
 
+    <script src="translations.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
